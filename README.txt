@@ -1,1 +1,1 @@
-Hi! My name is Olga and this is how I worked on my portfolio. 
+Hi, my name is Olga. Welcome to my portfolio!
