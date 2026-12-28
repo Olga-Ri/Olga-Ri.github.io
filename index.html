@@ -4,15 +4,14 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
 		<title>Olga Rios | Portfolio</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Olga Rios is a data analyst looking for roles in the Boston area. Projects in attendance data, SQL and research." />
 		<link rel="stylesheet" href="assets/css/main.css" />
-		<!-- Add custom CSS here  -->
-		<link rel="stylesheet" href="assets/css/portfolio-enhancements.css"
-			/>
+		<link rel="stylesheet" href="assets/css/portfolio-enhancements.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -20,24 +19,76 @@
 		<!-- Wrapper -->
 			<div id="wrapper" class="divided">
 
-				<!-- One -->
+				<!-- Intro -->
 					<section class="banner style1 orient-left content-align-left image-position-right fullscreen onload-image-fade-in onload-content-fade-right">
 						<div class="content">
+							<nav class="site-nav" aria-label="Sections">
+								<a href="#about" class="smooth-scroll">About</a>
+								<a href="#projects" class="smooth-scroll">Projects</a>
+								<a href="#education" class="smooth-scroll">Education</a>
+								<a href="#skills" class="smooth-scroll">Skills</a>
+								<a href="#contact" class="smooth-scroll">Contact</a>
+							</nav>
 							<h1>Olga Rios</h1>
-							<p class="major">I untangle messy data and turn it into stories that make sense to humans. 
+							<p class="availability">Looking for data analyst and research roles in the Boston area</p>
+							<p class="major">I untangle messy data and turn it into stories that make sense to humans.
 								In my free time, you'll find me tinkering with technology, crafting little corners of the internet to showcase ideas and discoveries.</p>
 							<ul class="actions stacked">
-								<li><a href="#first" class="button big wide smooth-scroll-middle">See My Projects</a></li>
+								<li><a href="#projects" class="button big wide smooth-scroll">See My Projects</a></li>
 							</ul>
 						</div>
 						<div class="image">
-							<img src="images/DSC01372.jpg" alt="Photo of Olga Rios" />
+							<img src="images/olga-portrait.jpg" alt="Photo of Olga Rios" />
 						</div>
 					</section>
 
-				<!-- Two -->
-					<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in" id="first">
+				<!-- About me -->
+					<section class="wrapper style1 align-center" id="about">
+						<div class="inner medium">
+							<h2>About Me</h2>
+							<p>I have a Cognitive Science degree from Columbia University with a concentration in Decision Science.
+								That background means I look at the numbers and also at the people and decisions behind them.</p>
+							<p>Today I manage student data at a new elementary school in Houston. The campus opened in August 2026 with no systems to inherit,
+								so I built its attendance, records and reporting processes from the ground up. I speak English and Spanish,
+								and I am looking for my next role in the Boston area.</p>
+						</div>
+					</section>
+
+				<!-- Projects, most recent first -->
+
+				<!-- Project: Pre-ADA (Nov - Dec 2026) -->
+					<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in" id="projects">
 						<div class="content">
+							<p class="date">November to December 2026</p>
+							<h2>Pre-ADA Attendance Research</h2>
+							<p>Texas funds schools on average daily attendance (ADA). At my school, a student who arrives by 10 AM still counts for that day.
+								I built a tracker in Google Sheets that my operations team uses every morning: teachers flag absences, I call or text families,
+								and each outcome and reason feeds recovery rates, risk tiers and root causes.</p>
+							<ul class="results">
+								<li><strong>59 of 408</strong><span>flagged absences recovered the same day, over 28 school days</span></li>
+								<li><strong>90% to 92.1%</strong><span>average daily attendance after the process began</span></li>
+								<li><strong>Illness</strong><span>was the top known reason students missed school</span></li>
+							</ul>
+							<p>The findings informed the school's plan to offer low-cost care at its on-campus clinic.
+								They also showed that "Other" was used too often, so clearer reason codes are the next fix.</p>
+							<ul class="actions stacked">
+								<li>
+									<a href="https://docs.google.com/document/d/1R1ATbl-lwzbaa6515k4K9g__rIcBzOYwmeB-o-1LwIY/view"
+										class="button primary-accent"
+										target="_blank"
+										rel="noopener">Read My Writing Sample</a>
+								</li>
+							</ul>
+						</div>
+						<div class="image">
+							<img src="images/school-bus.jpg" alt="Back of a yellow school bus against a blue sky" />
+						</div>
+					</section>
+
+				<!-- Project: Texas school funding (Feb 2026) -->
+					<section class="spotlight style1 orient-left content-align-left image-position-center onscroll-image-fade-in">
+						<div class="content">
+							<p class="date">February 2026</p>
 							<h2>SQL Case Study - Texas Public School Funding</h2>
 							<p>
 								I built a SQL case study on Texas public school funding to understand how district revenue and spending shift over time.
@@ -45,102 +96,136 @@
 							</p>
 							<ul class="actions stacked">
 								<li>
-  								  <a href="https://github.com/Olga-Ri/Texas-School-Funding-SQL-Case-Study"
-       								class="button"
-      							    target="_blank"
-      								 rel="noopener">
-   								   View Project (GitHub)
-   								 </a>
- 							 </li>
-							  <li>
-								  <a href="https://www.canva.com/design/DAG-ns8hEPE/gIc1CPXKEWV2P0-PPPJJ8A/edit"
-      								 class="button"
-   								     target="_blank"
-      								 rel="noopener">
-      								View Slides (Canva)
-   								 </a>
-  							</li>
-								</ul>
+									<a href="https://github.com/Olga-Ri/Texas-School-Funding-SQL-Case-Study"
+										class="button"
+										target="_blank"
+										rel="noopener">View Project (GitHub)</a>
+								</li>
+								<li>
+									<a href="https://www.canva.com/design/DAG-ns8hEPE/gIc1CPXKEWV2P0-PPPJJ8A/edit"
+										class="button"
+										target="_blank"
+										rel="noopener">View Slides (Canva)</a>
+								</li>
+							</ul>
 						</div>
 						<div class="image">
-							<img src="images/yellow-pencils.jpg" alt="presentation pic" />
+							<img src="images/yellow-pencils.jpg" alt="Rows of yellow pencils with one sharpened" />
 						</div>
 					</section>
 
-				<!-- Three -->
-					<section class="spotlight style1 orient-left content-align-left image-position-center onscroll-image-fade-in">
+				<!-- Project: Casa Latina (Mar 2025) -->
+					<section class="spotlight style1 orient-right content-align-left image-position-center onscroll-image-fade-in">
 						<div class="content">
+							<p class="date">March 2025</p>
 							<h2>Casa Latina Website</h2>
-							<p> I designed a Canva website for Casa Latina to organize student-facing information in one clear, welcoming place.
+							<p>I designed a Canva website for Casa Latina to organize student-facing information in one clear, welcoming place.
 								I focused on clean navigation and a consistent layout so people can quickly find what they need.
 							</p>
 							<ul class="actions stacked">
 								<li>
-								 <a href="https://casalatinacu.my.canva.site/your-paragraph-text-website"
-									 class="button"
-   								     target="_blank"
-     								 rel="noopener">
-   								 View Website
-							 	 </a>
-						 		</li>
+									<a href="https://casalatinacu.my.canva.site/your-paragraph-text-website"
+										class="button"
+										target="_blank"
+										rel="noopener">View Website</a>
+								</li>
+							</ul>
 						</div>
 						<div class="image">
-							<img src="images/casa bird pic.jpg" alt="casa website" />
-						</div>
-					</section>
-				
-				<!-- skills -->
-					<section class= "wrapper style1 align-center ">
-						<div class= "inner">
-							<h2>Technical Skills</h2>
-							<div class= "items style3 medium">
-								<section>
-									<span class= "icon solid style2 fa-code"></span>
-									<h3>Data Analysis</h3>
-									<p>Python, Excel,SQL</p>
-								</section>
-								<section>
-									<span class= "icon solid style2 fa-chart-bar"></span>
-									<h3>Visualization</h3>
-									<p>Tableau, Canva, Airtable</p>
-								</section>
-								<section>
-									<span class= "icon solid style2 fa-users"></span>
-									<h3>Community Advocacy</h3>
-									<p>Partnership Development, Survey Design</p>
-								</section>
-							</div>
+							<img src="images/casa bird pic.jpg" alt="Casa Latina's colorful bird illustration" />
 						</div>
 					</section>
 
-				<!-- Footer -->
-					<footer class="wrapper style1 align-center">
+				<!-- Undergraduate research -->
+					<section class="wrapper style1 align-center">
+						<div class="inner medium">
+							<p class="date">2022 to 2025</p>
+							<h2>Undergraduate Research at Columbia</h2>
+							<p>I interviewed 80 to 100 participants a week for a study funded by the Robin Hood Foundation,
+								built a database of 390+ news organizations for a data security study, and kept confidential records for a public health study.
+								The data security work became a poster I co-authored at USENIX SOUPS 2024.</p>
+						</div>
+					</section>
+
+				<!-- Education and certificates -->
+					<section class="wrapper style1" id="education">
 						<div class="inner">
-							<ul class="icons">
-								<!-- LinkedIn with circle background and larger size -->
-								<li><a href="https://www.linkedin.com/in/olga-rios-170b31218/"
-									    class= "icon brands style2 fa-linkedin-in"
-									    target="_blank"
-									    title= "Connect on LinkedIn">
-									    <span class="label">LinkedIn</span>
-								</a></li>
-
-								  <!-- Email with animated envelope effect -->
-								<li><a href = "mailto: oer2104@barnard.edu"
-									    class="icon style2 fa-envelope"
-									    title="Email Me">
-									<span class="label">Email</span>
-								</a></li>
-							</ul>
-							<!-- Add a subtle divider -->
-							<div class="divider style1">
-								<span class="icon solid fa-circle"></span>
-								<span class="icon solid fa-circle"></span>
-								<span class="icon solid fa-circle"></span>
+							<div class="columns">
+								<div>
+									<h2>Education</h2>
+									<h3>Master of Science</h3>
+									<p>In progress, expected May 2028</p>
+									<h3>Columbia University</h3>
+									<p>B.A. in Cognitive Science, May 2025<br />Concentration in Decision Science</p>
+								</div>
+								<div>
+									<h2>Certificates</h2>
+									<h3>Microsoft Power BI Data Analyst</h3>
+									<p>Professional Certificate, Coursera</p>
+									<h3>Google Project Management</h3>
+									<p>Professional Certificate, Coursera</p>
+									<h3>Healthcare Data Literacy</h3>
+									<p>Coursera</p>
+								</div>
 							</div>
+						</div>
+					</section>
 
-							    <!-- Copyright text -->
-							<p>&copy; Untitled. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+				<!-- Skills -->
+					<section class="wrapper style1 align-center" id="skills">
+						<div class="inner">
+							<h2>Technical Skills</h2>
+							<div class="items style3 medium">
+								<section>
+									<span class="icon solid style2 fa-code"></span>
+									<h3>Data Analysis</h3>
+									<ul>
+										<li>SQL and Python</li>
+										<li>Excel: pivot tables, XLOOKUP, SUMIFS</li>
+										<li>Data modeling, cleaning and validation</li>
+										<li>Root-cause analysis</li>
+									</ul>
+								</section>
+								<section>
+									<span class="icon solid style2 fa-chart-bar"></span>
+									<h3>Visualization and Reporting</h3>
+									<ul>
+										<li>Power BI and Tableau</li>
+										<li>Google Sheets and Airtable</li>
+										<li>Canva</li>
+										<li>Skyward and PEIMS state reporting</li>
+									</ul>
+								</section>
+								<section>
+									<span class="icon solid style2 fa-users"></span>
+									<h3>Research and Community</h3>
+									<ul>
+										<li>Survey design and data collection</li>
+										<li>VOXCO and RingCentral</li>
+										<li>Partnership development</li>
+										<li>English and Spanish</li>
+									</ul>
+								</section>
+							</div>
+						</div>
+					</section>
+
+				<!-- Contact -->
+					<footer class="wrapper style1 align-center" id="contact">
+						<div class="inner">
+							<h2>Let's Work Together</h2>
+							<p>I am looking for roles in the Boston area. Email me at <a href="mailto:riosolga113@gmail.com">riosolga113@gmail.com</a> or connect on LinkedIn.</p>
+							<ul class="icons">
+								<li><a href="https://www.linkedin.com/in/olga-rios-170b31218/"
+									class="icon brands style2 fa-linkedin-in"
+									target="_blank"
+									rel="noopener"
+									title="Connect on LinkedIn"><span class="label">LinkedIn</span></a></li>
+								<li><a href="mailto:riosolga113@gmail.com"
+									class="icon style2 fa-envelope"
+									title="Email Me"><span class="label">Email</span></a></li>
+							</ul>
+							<p>&copy; 2026 Olga Rios. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
 						</div>
 					</footer>
 			</div>
